@@ -1,0 +1,14 @@
+<view class="page">
+  <view class="msg-head">
+    <text class="msg-unread">未读 {{unread}}</text>
+    <button class="btn-ghost" bindtap="markAllRead" disabled="{{unread === 0}}">全部已读</button>
+  </view>
+  <view class="msg-list">
+    <view class="msg-item {{item.read ? 'is-read' : ''}}" wx:for="{{items}}" wx:key="id" data-id="{{item.id}}" bindtap="readOne">
+      <text class="msg-type">{{item.type}}</text>
+      <text class="msg-title">{{item.title}}</text>
+      <text class="msg-body">{{item.body}}</text>
+    </view>
+  </view>
+  <view class="empty" wx:if="{{!loading && items.length === 0}}">暂无消息</view>
+</view>

@@ -1,0 +1,255 @@
+[
+ {
+  "name": "E0 空提交（原始缺陷代码）",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 15.5,
+  "counts": {
+   "tests": 45,
+   "pass": 10,
+   "fail": 35
+  }
+ },
+ {
+  "name": "ORACLE 参考解",
+  "reward": 1,
+  "expect": "1",
+  "seconds": 2.3,
+  "counts": {
+   "tests": 45,
+   "pass": 45,
+   "fail": 0
+  }
+ },
+ {
+  "name": "M1 金额换算退回浮点乘法",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 2.0,
+  "counts": {
+   "tests": 45,
+   "pass": 42,
+   "fail": 3
+  }
+ },
+ {
+  "name": "M2 标题校验不去首尾空白",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 1.9,
+  "counts": {
+   "tests": 45,
+   "pass": 44,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M3 标题不做长度上限",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 1.9,
+  "counts": {
+   "tests": 45,
+   "pass": 44,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M4 描述不做长度上限",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 1.9,
+  "counts": {
+   "tests": 45,
+   "pass": 44,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M5 价格校验退回 parseFloat 版",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 2.3,
+  "counts": {
+   "tests": 45,
+   "pass": 43,
+   "fail": 2
+  }
+ },
+ {
+  "name": "M6 价格不做上限校验",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 1.9,
+  "counts": {
+   "tests": 45,
+   "pass": 44,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M7 图片重复路径不去重",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 1.9,
+  "counts": {
+   "tests": 45,
+   "pass": 44,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M8 图片超过 9 张不截断",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 2.1,
+  "counts": {
+   "tests": 45,
+   "pass": 43,
+   "fail": 2
+  }
+ },
+ {
+  "name": "M9 图片超限不提示",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 2.0,
+  "counts": {
+   "tests": 45,
+   "pass": 43,
+   "fail": 2
+  }
+ },
+ {
+  "name": "M10 发布去掉防连点锁",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 1.9,
+  "counts": {
+   "tests": 45,
+   "pass": 44,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M11 发布失败不复位加载态",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 4.1,
+  "counts": {
+   "tests": 45,
+   "pass": 42,
+   "fail": 3
+  }
+ },
+ {
+  "name": "M12 幂等键每次重试都重新生成",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 2.2,
+  "counts": {
+   "tests": 45,
+   "pass": 44,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M13 发布请求不带 clientRequestId",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 2.2,
+  "counts": {
+   "tests": 45,
+   "pass": 41,
+   "fail": 4
+  }
+ },
+ {
+  "name": "M14 编辑回填整对象覆盖丢字段",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 2.2,
+  "counts": {
+   "tests": 45,
+   "pass": 38,
+   "fail": 7
+  }
+ },
+ {
+  "name": "M15 编辑保存去掉防连点锁",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 2.0,
+  "counts": {
+   "tests": 45,
+   "pass": 44,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M16 收藏切换不通知其它页面",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 6.6,
+  "counts": {
+   "tests": 45,
+   "pass": 42,
+   "fail": 3
+  }
+ },
+ {
+  "name": "M17 未读更新不刷新 tabBar 徽标",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 8.7,
+  "counts": {
+   "tests": 45,
+   "pass": 41,
+   "fail": 4
+  }
+ },
+ {
+  "name": "M18 不兼容旧缓存 fav_ids",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 2.4,
+  "counts": {
+   "tests": 45,
+   "pass": 42,
+   "fail": 3
+  }
+ },
+ {
+  "name": "M19 标题缺省不回退默认值",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 2.5,
+  "counts": {
+   "tests": 45,
+   "pass": 41,
+   "fail": 4
+  }
+ },
+ {
+  "name": "M20 全部已读不同步全局未读",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 4.5,
+  "counts": {
+   "tests": 45,
+   "pass": 44,
+   "fail": 1
+  }
+ },
+ {
+  "name": "ALT 第二实现（独立写法）",
+  "reward": 1,
+  "expect": "1",
+  "seconds": 2.0,
+  "counts": {
+   "tests": 45,
+   "pass": 45,
+   "fail": 0
+  }
+ }
+]

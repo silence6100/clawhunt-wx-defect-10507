@@ -1,0 +1,34 @@
+<view class="page">
+  <view class="form-item">
+    <text class="label">标题</text>
+    <input class="input" data-field="title" value="{{form.title}}" bindinput="onInput" maxlength="60" placeholder="品牌型号、成色、入手渠道" />
+  </view>
+  <view class="form-item">
+    <text class="label">描述</text>
+    <textarea class="textarea" data-field="description" value="{{form.description}}" bindinput="onInput" maxlength="800" placeholder="补充描述，让买家更了解你的闲置" />
+  </view>
+  <view class="form-item">
+    <text class="label">价格（元）</text>
+    <input class="input" data-field="priceYuan" type="digit" value="{{form.priceYuan}}" bindinput="onInput" placeholder="如 19.90" />
+  </view>
+  <view class="form-item">
+    <text class="label">分类</text>
+    <view class="cats">
+      <text class="cat {{form.category === 'book' ? 'active' : ''}}" data-category="book" bindtap="selectCategory">教材</text>
+      <text class="cat {{form.category === 'digital' ? 'active' : ''}}" data-category="digital" bindtap="selectCategory">数码</text>
+      <text class="cat {{form.category === 'sport' ? 'active' : ''}}" data-category="sport" bindtap="selectCategory">运动</text>
+      <text class="cat {{form.category === 'life' ? 'active' : ''}}" data-category="life" bindtap="selectCategory">生活</text>
+    </view>
+  </view>
+  <view class="form-item">
+    <text class="label">图片（最多 9 张）</text>
+    <view class="image-grid">
+      <view class="image-cell" wx:for="{{form.images}}" wx:key="*this">
+        <image src="{{item}}" mode="aspectFill" />
+        <view class="remove" data-index="{{index}}" bindtap="removeImage">×</view>
+      </view>
+      <view class="image-add" bindtap="chooseImages">+</view>
+    </view>
+  </view>
+  <button class="btn-primary" loading="{{submitting}}" disabled="{{submitting}}" bindtap="submit">发布</button>
+</view>
